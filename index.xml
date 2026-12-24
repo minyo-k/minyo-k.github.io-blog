@@ -10,12 +10,13 @@
 <atom:link href="https://minyo-k.github.io/minyo-k.github.io-blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog built with Quarto</description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Wed, 23 Dec 2026 15:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Post With Code</title>
   <dc:creator>Harlow Malloc</dc:creator>
   <link>https://minyo-k.github.io/minyo-k.github.io-blog/posts/post-with-code/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -30,7 +31,7 @@
   <category>code</category>
   <category>analysis</category>
   <guid>https://minyo-k.github.io/minyo-k.github.io-blog/posts/post-with-code/</guid>
-  <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
   <media:content url="https://minyo-k.github.io/minyo-k.github.io-blog/posts/post-with-code/image.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 <item>
@@ -38,6 +39,7 @@
   <dc:creator>Tristan O&#39;Malley</dc:creator>
   <link>https://minyo-k.github.io/minyo-k.github.io-blog/posts/welcome/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -52,7 +54,7 @@
  ]]></description>
   <category>news</category>
   <guid>https://minyo-k.github.io/minyo-k.github.io-blog/posts/welcome/</guid>
-  <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+  <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

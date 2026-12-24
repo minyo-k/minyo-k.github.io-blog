@@ -4,7 +4,7 @@ project:
 website:
   description: "A blog built with Quarto"
   site-url: https://minyo-k.github.io/minyo-k.github.io-blog/
-  title: "my-blog"
+  title: "Mathematics & Engineering"
   navbar:
     left:
       - href: index.qmd

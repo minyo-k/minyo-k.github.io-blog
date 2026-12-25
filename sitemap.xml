@@ -1,19 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/about.html</loc>
-    <lastmod>2026-12-24T05:22:46.263Z</lastmod>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/physics.html</loc>
+    <lastmod>2026-12-25T06:54:12.502Z</lastmod>
   </url>
   <url>
-    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/posts/welcome/index.html</loc>
-    <lastmod>2026-12-24T05:22:46.265Z</lastmod>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/fields/engineering/information-theory.html</loc>
+    <lastmod>2026-12-25T06:58:44.280Z</lastmod>
+  </url>
+  <url>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/fields/mathematics/probability.html</loc>
+    <lastmod>2026-12-25T06:59:42.908Z</lastmod>
+  </url>
+  <url>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/fields/mathematics/analysis.html</loc>
+    <lastmod>2026-12-25T06:59:43.532Z</lastmod>
+  </url>
+  <url>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/fields/mathematics/linear-algebra.html</loc>
+    <lastmod>2026-12-25T06:59:41.712Z</lastmod>
+  </url>
+  <url>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/fields/physics/electromagnetism.html</loc>
+    <lastmod>2026-12-25T06:59:46.608Z</lastmod>
+  </url>
+  <url>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/graph.html</loc>
+    <lastmod>2026-12-25T06:54:13.710Z</lastmod>
+  </url>
+  <url>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/quantum-information.html</loc>
+    <lastmod>2026-12-25T06:54:13.106Z</lastmod>
+  </url>
+  <url>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/computer.html</loc>
+    <lastmod>2026-12-25T06:59:41.092Z</lastmod>
+  </url>
+  <url>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/mathematics.html</loc>
+    <lastmod>2026-12-25T06:54:10.726Z</lastmod>
   </url>
   <url>
     <loc>https://minyo-k.github.io/minyo-k.github.io-blog/index.html</loc>
-    <lastmod>2026-12-24T07:11:48.302Z</lastmod>
+    <lastmod>2026-12-25T06:59:40.484Z</lastmod>
   </url>
   <url>
-    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/posts/post-with-code/index.html</loc>
-    <lastmod>2026-12-24T05:22:46.265Z</lastmod>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/engineering.html</loc>
+    <lastmod>2026-12-25T06:54:11.322Z</lastmod>
+  </url>
+  <url>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/about.html</loc>
+    <lastmod>2026-12-25T06:54:10.134Z</lastmod>
+  </url>
+  <url>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/fields/physics/classical-mechanics.html</loc>
+    <lastmod>2026-12-25T06:59:46.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/fields/mathematics/group-theory.html</loc>
+    <lastmod>2026-12-25T06:59:42.308Z</lastmod>
+  </url>
+  <url>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/fields/mathematics/topology-geometry.html</loc>
+    <lastmod>2026-12-25T06:59:44.128Z</lastmod>
+  </url>
+  <url>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/fields/engineering/coding-theory.html</loc>
+    <lastmod>2026-12-25T06:59:44.740Z</lastmod>
+  </url>
+  <url>
+    <loc>https://minyo-k.github.io/minyo-k.github.io-blog/fields/engineering/wave.html</loc>
+    <lastmod>2026-12-25T06:59:45.380Z</lastmod>
   </url>
 </urlset>

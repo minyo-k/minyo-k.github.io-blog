@@ -4,12 +4,37 @@ listing:
   contents: posts
   feed: true
   sort: "date desc"
-  type: default
+  type: table
   categories: true
   sort-ui: false
   filter-ui: false
 page-layout: full
-title-block-banner: true
 ---
 
+수학은 다시 찾아볼 수 있는 목차로, 공학·컴퓨터·물리는 오래 가져갈 핵심 아이디어로 기록합니다. 개념 태그는 서로 다른 분야의 글을 연결합니다.
+
+::: {.field-grid}
+::: {.field-card}
+### [Mathematics](mathematics.qmd)
+선형대수 · 군론 · 확률론 · 해석학 · 위상과 기하
+:::
+::: {.field-card}
+### [Engineering](engineering.qmd)
+정보이론 · 부호화이론 · Wave
+:::
+::: {.field-card}
+### [Computer](computer.qmd)
+컴퓨터와 AI
+:::
+::: {.field-card}
+### [Physics](physics.qmd)
+고전역학 · 전자기학
+:::
+:::
+
+양자정보처럼 여러 분야를 가로지르는 주제는 [Quantum Information](quantum-information.qmd)에서 모아 봅니다. [Knowledge Graph](graph.qmd)에서는 개념 태그로 글 사이를 탐색할 수 있습니다.
+
+## 최근 글
+
+새 글은 발행일 기준 최신순으로 표시됩니다.
 

@@ -1,19 +1,9 @@
 ---
 title: "About"
-image: profile.jpg
-about:
-  template: jolla
-  links:
-    - icon: bluesky
-      text: Bluesky
-      href: https://bsky.app/
-    - icon: linkedin
-      text: LinkedIn
-      href: https://linkedin.com
-    - icon: github
-      text: Github
-      href: https://github.com
-
 ---
 
-About this blog
+**Mathematics & Engineering**은 공부한 내용을 오래 쓸 수 있는 지식으로 정리하는 블로그입니다.
+
+수학은 선형대수, 군론, 확률론, 해석학, 위상과 기하를 다시 찾아볼 수 있는 목차로 쌓습니다. 공학·컴퓨터·물리는 모든 내용을 따라가기보다 기억하고 싶은 핵심 아이디어를 골라 기록합니다.
+
+각 글에는 하나의 주된 분야와 하위 분야가 있습니다. 분야를 넘나드는 개념은 태그와 관련 글 링크로 연결합니다. 양자정보는 어느 한 분야에 넣지 않고 [연결 허브](quantum-information.qmd)에서 함께 살펴봅니다.

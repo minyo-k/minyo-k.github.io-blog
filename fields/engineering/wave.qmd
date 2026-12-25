@@ -1,0 +1,9 @@
+---
+title: "Wave"
+listing:
+  contents: ../../posts/engineering/wave/*.qmd
+  sort: "date desc"
+  type: table
+---
+
+파동과 그 응용에서 오래 가져갈 핵심 아이디어를 모읍니다. 글을 추가하면 이곳에 자동으로 나타납니다.

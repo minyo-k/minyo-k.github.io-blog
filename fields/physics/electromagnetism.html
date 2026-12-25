@@ -392,6 +392,52 @@ window.Quarto = {
 </table>
 <div class="listing-no-matching d-none">No matching items</div>
 </div></main> <!-- /main -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const main = document.getElementById("quarto-document-content");
+  const marker = "/posts/engineering/";
+  const path = window.location.pathname;
+  if (!main || !path.includes(marker) || !path.endsWith(".html")) return;
+
+  const base = path.slice(0, path.indexOf(marker));
+  const mathPrefix = `${base}/posts/mathematics/`;
+  const concepts = new Map();
+
+  for (const link of main.querySelectorAll("a[href]")) {
+    const target = new URL(link.href, window.location.href);
+    if (target.origin !== window.location.origin ||
+        !target.pathname.startsWith(mathPrefix) ||
+        !target.pathname.endsWith(".html")) continue;
+
+    const label = link.textContent.trim();
+    if (!label) continue;
+    const key = target.pathname + target.hash;
+    if (!concepts.has(key)) concepts.set(key, { href: target.href, label });
+  }
+
+  if (concepts.size === 0) return;
+
+  const box = document.createElement("aside");
+  box.className = "math-behind";
+  box.setAttribute("aria-label", "The Mathematics behind");
+
+  const heading = document.createElement("strong");
+  heading.textContent = "The Mathematics behind:";
+  box.append(heading);
+
+  const list = document.createElement("ul");
+  for (const concept of concepts.values()) {
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = concept.href;
+    link.textContent = concept.label;
+    item.append(link);
+    list.append(item);
+  }
+  box.append(list);
+  main.append(box);
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

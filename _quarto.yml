@@ -6,7 +6,6 @@ project:
     - assets/graph.js
 
 website:
-  description: "A connected notebook for mathematics, engineering, computing, and physics"
   site-url: https://minyo-k.github.io/minyo-k.github.io-blog/
   title: "Mathematics & Engineering"
   navbar:
@@ -27,14 +26,12 @@ website:
             text: Quantum Information
           - href: graph.qmd
             text: Knowledge Graph
-      - href: about.qmd
-        text: About
     right:
       - icon: github
         href: https://github.com/minyo-k/
 format:
   html:
-    lang: ko
+    lang: en
     theme:
       light: cosmo
       dark: darkly

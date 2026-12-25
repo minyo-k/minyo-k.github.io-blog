@@ -2,9 +2,7 @@
 title: "Knowledge Graph"
 ---
 
-게시글과 개념 태그가 어떻게 연결되는지 보여줍니다. 글을 추가할 때 `categories`에 공유 개념을 적으면 그래프에 자동으로 반영됩니다.
-
-<div id="knowledge-graph" class="knowledge-graph" aria-label="게시글과 개념 태그의 연결 그래프"></div>
-<p id="graph-status" class="graph-status">글과 태그를 불러오는 중입니다.</p>
+<div id="knowledge-graph" class="knowledge-graph" aria-label="Knowledge graph"></div>
+<p id="graph-status" class="graph-status"></p>
 
 <script src="assets/graph.js" defer></script>

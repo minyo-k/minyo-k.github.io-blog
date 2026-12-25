@@ -2,12 +2,6 @@
 title: "Quantum Information"
 ---
 
-양자정보는 수학·공학·물리·컴퓨터를 가로지르는 **연결 주제**입니다. 각 글은 가장 자연스러운 분야의 목차에 두고, 양자정보와 관련된 글에는 `Quantum Information` 태그를 붙입니다.
-
-예를 들어 안정자 부호는 [Coding Theory](fields/engineering/coding-theory.qmd)에 두고 군론과 양자정보를 태그로 연결할 수 있습니다. 양자 회로를 다루는 글은 [Computer](computer.qmd)에, 필요한 선형대수 내용은 [Linear Algebra](fields/mathematics/linear-algebra.qmd)에 둡니다.
-
-## 연결된 글
-
-<div id="quantum-posts" class="topic-posts">양자정보 글이 쌓이면 여기에 나타납니다.</div>
+<div id="quantum-posts" class="topic-posts"></div>
 
 <script src="assets/graph.js" defer></script>

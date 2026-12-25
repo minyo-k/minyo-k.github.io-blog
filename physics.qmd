@@ -2,15 +2,11 @@
 title: "Physics"
 ---
 
-물리에서 배운 내용을 공학과 수학의 관점에서도 다시 볼 수 있도록 연결합니다.
-
 ::: {.field-grid}
 ::: {.field-card}
 ### [Classical Mechanics](fields/physics/classical-mechanics.qmd)
-운동, 보존 법칙과 역학계
 :::
 ::: {.field-card}
 ### [Electromagnetism](fields/physics/electromagnetism.qmd)
-장, 전자기파와 맥스웰 방정식
 :::
 :::

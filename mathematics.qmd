@@ -2,27 +2,20 @@
 title: "Mathematics"
 ---
 
-수학은 강의 순서에 얽매이지 않고 다시 찾아볼 수 있는 위키형 목차로 정리합니다.
-
 ::: {.field-grid}
 ::: {.field-card}
 ### [Linear Algebra](fields/mathematics/linear-algebra.qmd)
-벡터 공간, 선형 사상, 행렬과 고유값
 :::
 ::: {.field-card}
 ### [Group Theory](fields/mathematics/group-theory.qmd)
-군, 작용, 대칭과 표현
 :::
 ::: {.field-card}
 ### [Probability](fields/mathematics/probability.qmd)
-확률 공간, 확률 변수와 수렴
 :::
 ::: {.field-card}
 ### [Analysis](fields/mathematics/analysis.qmd)
-극한, 연속, 측도와 적분
 :::
 ::: {.field-card}
 ### [Topology & Geometry](fields/mathematics/topology-geometry.qmd)
-공간, 위상, 다양체와 기하
 :::
 :::

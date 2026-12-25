@@ -12,20 +12,8 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: mathematics.qmd
-        text: Mathematics
-      - href: engineering.qmd
-        text: Engineering
-      - href: computer.qmd
-        text: Computer
-      - href: physics.qmd
-        text: Physics
-      - text: Explore
-        menu:
-          - href: quantum-information.qmd
-            text: Quantum Information
-          - href: graph.qmd
-            text: Knowledge Graph
+      - href: graph.qmd
+        text: Knowledge Graph
     right:
       - icon: github
         href: https://github.com/minyo-k/

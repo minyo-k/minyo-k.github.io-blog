@@ -94,6 +94,16 @@ def home_html(posts: list[dict]) -> str:
                     lines.append(f'<li><a href="{topic_url}">{escape(topic_label)} <span>({count})</span></a></li>')
             lines.append('</ul>')
         lines.append('</div>')
+    quantum_count = sum(
+        any(tag.casefold() == "quantum information" for tag in post["tags"])
+        for post in posts
+    )
+    lines.append('<div class="category-group">')
+    lines.append(
+        f'<a class="category-field" href="quantum-information.html">'
+        f'Quantum Information <span>({quantum_count})</span></a>'
+    )
+    lines.append('</div>')
     lines.extend(['</aside>', '</div>'])
     return "\n".join(lines) + "\n"
 

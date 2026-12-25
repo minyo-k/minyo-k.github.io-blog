@@ -4,139 +4,104 @@
     "href": "physics.html",
     "title": "Physics",
     "section": "",
-    "text": "물리에서 배운 내용을 공학과 수학의 관점에서도 다시 볼 수 있도록 연결합니다.\n\n\nClassical Mechanics\n운동, 보존 법칙과 역학계\n\n\nElectromagnetism\n장, 전자기파와 맥스웰 방정식"
+    "text": "Classical Mechanics\n\n\nElectromagnetism"
   },
   {
     "objectID": "fields/engineering/information-theory.html",
     "href": "fields/engineering/information-theory.html",
     "title": "Information Theory",
     "section": "",
-    "text": "정보이론에서 오래 가져갈 핵심 아이디어를 모읍니다. 글을 추가하면 이곳에 자동으로 나타납니다.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n일치 없음"
+    "text": "No matching items"
   },
   {
     "objectID": "fields/mathematics/probability.html",
     "href": "fields/mathematics/probability.html",
     "title": "Probability",
     "section": "",
-    "text": "확률론을 다시 찾아볼 수 있도록 정리하는 목차입니다. 글을 추가하면 이곳에 자동으로 나타납니다.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n일치 없음"
+    "text": "No matching items"
   },
   {
     "objectID": "fields/mathematics/analysis.html",
     "href": "fields/mathematics/analysis.html",
     "title": "Analysis",
     "section": "",
-    "text": "해석학을 다시 찾아볼 수 있도록 정리하는 목차입니다. 글을 추가하면 이곳에 자동으로 나타납니다.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n일치 없음"
+    "text": "No matching items"
   },
   {
     "objectID": "fields/mathematics/linear-algebra.html",
     "href": "fields/mathematics/linear-algebra.html",
     "title": "Linear Algebra",
     "section": "",
-    "text": "선형대수 내용을 다시 찾아볼 수 있도록 정리하는 목차입니다. 글을 추가하면 이곳에 자동으로 나타납니다.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n일치 없음"
+    "text": "No matching items"
   },
   {
     "objectID": "fields/physics/electromagnetism.html",
     "href": "fields/physics/electromagnetism.html",
     "title": "Electromagnetism",
     "section": "",
-    "text": "전자기학에서 오래 가져갈 핵심 아이디어를 모읍니다. 글을 추가하면 이곳에 자동으로 나타납니다.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n일치 없음"
-  },
-  {
-    "objectID": "graph.html",
-    "href": "graph.html",
-    "title": "Knowledge Graph",
-    "section": "",
-    "text": "게시글과 개념 태그가 어떻게 연결되는지 보여줍니다. 글을 추가할 때 categories에 공유 개념을 적으면 그래프에 자동으로 반영됩니다.\n\n\n\n\n글과 태그를 불러오는 중입니다."
-  },
-  {
-    "objectID": "quantum-information.html",
-    "href": "quantum-information.html",
-    "title": "Quantum Information",
-    "section": "",
-    "text": "양자정보는 수학·공학·물리·컴퓨터를 가로지르는 연결 주제입니다. 각 글은 가장 자연스러운 분야의 목차에 두고, 양자정보와 관련된 글에는 Quantum Information 태그를 붙입니다.\n예를 들어 안정자 부호는 Coding Theory에 두고 군론과 양자정보를 태그로 연결할 수 있습니다. 양자 회로를 다루는 글은 Computer에, 필요한 선형대수 내용은 Linear Algebra에 둡니다."
-  },
-  {
-    "objectID": "quantum-information.html#연결된-글",
-    "href": "quantum-information.html#연결된-글",
-    "title": "Quantum Information",
-    "section": "연결된 글",
-    "text": "연결된 글\n\n양자정보 글이 쌓이면 여기에 나타납니다."
-  },
-  {
-    "objectID": "computer.html",
-    "href": "computer.html",
-    "title": "Computer",
-    "section": "",
-    "text": "컴퓨터 분야의 글을 모읍니다. 현재는 AI를 중심으로 시작하고, 글이 쌓이면 하위 분야를 나눕니다.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n일치 없음"
-  },
-  {
-    "objectID": "mathematics.html",
-    "href": "mathematics.html",
-    "title": "Mathematics",
-    "section": "",
-    "text": "수학은 강의 순서에 얽매이지 않고 다시 찾아볼 수 있는 위키형 목차로 정리합니다.\n\n\nLinear Algebra\n벡터 공간, 선형 사상, 행렬과 고유값\n\n\nGroup Theory\n군, 작용, 대칭과 표현\n\n\nProbability\n확률 공간, 확률 변수와 수렴\n\n\nAnalysis\n극한, 연속, 측도와 적분\n\n\nTopology & Geometry\n공간, 위상, 다양체와 기하"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Mathematics & Engineering",
-    "section": "",
-    "text": "수학은 다시 찾아볼 수 있는 목차로, 공학·컴퓨터·물리는 오래 가져갈 핵심 아이디어로 기록합니다. 개념 태그는 서로 다른 분야의 글을 연결합니다.\n양자정보처럼 여러 분야를 가로지르는 주제는 Quantum Information에서 모아 봅니다. Knowledge Graph에서는 개념 태그로 글 사이를 탐색할 수 있습니다."
-  },
-  {
-    "objectID": "index.html#최근-글",
-    "href": "index.html#최근-글",
-    "title": "Mathematics & Engineering",
-    "section": "최근 글",
-    "text": "최근 글\n새 글은 발행일 기준 최신순으로 표시됩니다."
+    "text": "No matching items"
   },
   {
     "objectID": "engineering.html",
     "href": "engineering.html",
     "title": "Engineering",
     "section": "",
-    "text": "공학에서는 오래 기억하고 싶은 원리와 문제 해결 방식을 골라 정리하고, 필요한 수학 글과 연결합니다.\n\n\nInformation Theory\n정보량, 엔트로피와 채널\n\n\nCoding Theory\n부호, 복호와 오류 정정\n\n\nWave\n파동과 그 응용"
+    "text": "Information Theory\n\n\nCoding Theory\n\n\nWave"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Mathematics & Engineering",
     "section": "",
-    "text": "Mathematics & Engineering은 공부한 내용을 오래 쓸 수 있는 지식으로 정리하는 블로그입니다.\n수학은 선형대수, 군론, 확률론, 해석학, 위상과 기하를 다시 찾아볼 수 있는 목차로 쌓습니다. 공학·컴퓨터·물리는 모든 내용을 따라가기보다 기억하고 싶은 핵심 아이디어를 골라 기록합니다.\n각 글에는 하나의 주된 분야와 하위 분야가 있습니다. 분야를 넘나드는 개념은 태그와 관련 글 링크로 연결합니다. 양자정보는 어느 한 분야에 넣지 않고 연결 허브에서 함께 살펴봅니다."
+    "text": "Categories\n\nAll (0)\n\nMathematics (0)\n\n\nLinear Algebra (0)\n\n\nGroup Theory (0)\n\n\nProbability (0)\n\n\nAnalysis (0)\n\n\nTopology & Geometry (0)\n\n\n\n\nEngineering (0)\n\n\nInformation Theory (0)\n\n\nCoding Theory (0)\n\n\nWave (0)\n\n\n\n\nComputer (0)\n\n\nPhysics (0)\n\n\nClassical Mechanics (0)\n\n\nElectromagnetism (0)"
+  },
+  {
+    "objectID": "mathematics.html",
+    "href": "mathematics.html",
+    "title": "Mathematics",
+    "section": "",
+    "text": "Linear Algebra\n\n\nGroup Theory\n\n\nProbability\n\n\nAnalysis\n\n\nTopology & Geometry"
+  },
+  {
+    "objectID": "computer.html",
+    "href": "computer.html",
+    "title": "Computer",
+    "section": "",
+    "text": "No matching items"
   },
   {
     "objectID": "fields/physics/classical-mechanics.html",
     "href": "fields/physics/classical-mechanics.html",
     "title": "Classical Mechanics",
     "section": "",
-    "text": "고전역학에서 오래 가져갈 핵심 아이디어를 모읍니다. 글을 추가하면 이곳에 자동으로 나타납니다.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n일치 없음"
+    "text": "No matching items"
   },
   {
     "objectID": "fields/mathematics/group-theory.html",
     "href": "fields/mathematics/group-theory.html",
     "title": "Group Theory",
     "section": "",
-    "text": "군론을 다시 찾아볼 수 있도록 정리하는 목차입니다. 글을 추가하면 이곳에 자동으로 나타납니다.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n일치 없음"
+    "text": "No matching items"
   },
   {
     "objectID": "fields/mathematics/topology-geometry.html",
     "href": "fields/mathematics/topology-geometry.html",
     "title": "Topology & Geometry",
     "section": "",
-    "text": "위상수학과 기하학을 다시 찾아볼 수 있도록 정리하는 목차입니다. 글을 추가하면 이곳에 자동으로 나타납니다.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n일치 없음"
+    "text": "No matching items"
   },
   {
     "objectID": "fields/engineering/coding-theory.html",
     "href": "fields/engineering/coding-theory.html",
     "title": "Coding Theory",
     "section": "",
-    "text": "부호화이론에서 오래 가져갈 핵심 아이디어를 모읍니다. 글을 추가하면 이곳에 자동으로 나타납니다.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n일치 없음"
+    "text": "No matching items"
   },
   {
     "objectID": "fields/engineering/wave.html",
     "href": "fields/engineering/wave.html",
     "title": "Wave",
     "section": "",
-    "text": "파동과 그 응용에서 오래 가져갈 핵심 아이디어를 모읍니다. 글을 추가하면 이곳에 자동으로 나타납니다.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n일치 없음"
+    "text": "No matching items"
   }
 ]

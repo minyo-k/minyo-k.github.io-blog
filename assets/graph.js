@@ -18,8 +18,8 @@
     if (!graph) return;
     const groups = ["topic", "post", "concept"].map(type => data.nodes.filter(node => node.type === type));
     if (!groups[1].length) {
-      graph.textContent = "첫 글을 게시하고 개념 태그를 붙이면 연결 그래프가 나타납니다.";
-      if (status) status.textContent = "아직 게시된 글이 없습니다.";
+      graph.textContent = "No posts yet.";
+      if (status) status.textContent = "";
       return;
     }
 
@@ -31,7 +31,7 @@
       positions.set(node.id, { x: x[column], y: (height * (index + 1)) / (group.length + 1) });
     }));
 
-    const svg = svgElement("svg", { viewBox: `0 0 ${width} ${height}`, role: "img", "aria-label": "분야, 글, 개념 태그 사이의 연결" });
+    const svg = svgElement("svg", { viewBox: `0 0 ${width} ${height}`, role: "img", "aria-label": "Connections between fields, posts, and concepts" });
     svg.style.height = `${height}px`;
     const lines = [];
     data.links.forEach(link => {
@@ -69,7 +69,7 @@
       nodes.push({ node, wrapper });
     });
     graph.replaceChildren(svg);
-    if (status) status.textContent = `${groups[1].length}개 글 · ${groups[2].length}개 개념 태그. 점에 마우스를 올리면 직접 연결된 항목이 강조됩니다.`;
+    if (status) status.textContent = `${groups[1].length} posts · ${groups[2].length} concepts`;
   }
 
   function showQuantum(data) {
@@ -99,5 +99,5 @@
       return response.json();
     })
     .then(data => { showGraph(data); showQuantum(data); })
-    .catch(() => { if (status) status.textContent = "연결 정보를 불러오지 못했습니다."; });
+    .catch(() => { if (status) status.textContent = "Could not load graph data."; });
 })();

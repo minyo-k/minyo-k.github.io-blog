@@ -24,6 +24,7 @@ format:
       light: cosmo
       dark: darkly
     css: styles.css
+    include-after-body: _includes/math-behind.html
 
 
 

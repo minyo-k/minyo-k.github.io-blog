@@ -230,3 +230,30 @@ body:has(.home-layout) #title-block-header .title {
 .quantum-list li {
   margin: 0.5rem 0;
 }
+
+.math-behind {
+  margin: 2rem 0 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--bs-border-color);
+  border-radius: 0.25rem;
+  background: var(--bs-tertiary-bg);
+  font-size: 0.86rem;
+}
+
+.math-behind strong {
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.math-behind ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.math-behind a {
+  color: var(--bs-link-color);
+}
